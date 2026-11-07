@@ -7,3 +7,5 @@ output/~tmp_*
 output/*.db-wal
 output/*.db-shm
 *.lock
+config.bat
+node_modules
